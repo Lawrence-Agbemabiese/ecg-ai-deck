@@ -131,50 +131,88 @@
         <section class="slide theme-ai">
           <div class="eyebrow">Slide 7 · What the System Does</div>
           <h2>One operating loop turns data into recovery</h2>
-          <div class="process-flow">
-            <article class="process-step">
-              <span class="step-number">1</span>
-              <h3>Connect data</h3>
-              <p>One governed operating picture</p>
-            </article>
-            <article class="process-step">
-              <span class="step-number">2</span>
-              <h3>Score risk</h3>
-              <p>Customers, transformers, feeders</p>
-            </article>
-            <article class="process-step">
-              <span class="step-number">3</span>
-              <h3>Dispatch cases</h3>
-              <p>Prioritized work orders</p>
-            </article>
-            <article class="process-step">
-              <span class="step-number">4</span>
-              <h3>Learn fast</h3>
-              <p>Outcomes improve the models</p>
-            </article>
+          <div class="content-with-diagram">
+            <div class="process-flow">
+              <article class="process-step">
+                <span class="step-number">1</span>
+                <h3>Connect data</h3>
+                <p>One governed operating picture</p>
+              </article>
+              <article class="process-step">
+                <span class="step-number">2</span>
+                <h3>Score risk</h3>
+                <p>Customers, transformers, feeders</p>
+              </article>
+              <article class="process-step">
+                <span class="step-number">3</span>
+                <h3>Dispatch cases</h3>
+                <p>Prioritized work orders</p>
+              </article>
+              <article class="process-step">
+                <span class="step-number">4</span>
+                <h3>Learn fast</h3>
+                <p>Outcomes improve the models</p>
+              </article>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 320 260" aria-label="Operating loop diagram">
+                <defs>
+                  <marker id="loop-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                    <path d="M0,0 L8,3 L0,6 Z" class="diagram-arrow"></path>
+                  </marker>
+                </defs>
+                <path d="M160 42 C230 42 278 88 278 130 C278 176 230 218 160 218 C90 218 42 176 42 130 C42 88 90 42 160 42" class="diagram-loop" marker-end="url(#loop-arrow)"></path>
+                <circle cx="160" cy="58" r="28" class="diagram-node ai-fill"></circle>
+                <circle cx="252" cy="130" r="28" class="diagram-node data-fill"></circle>
+                <circle cx="160" cy="202" r="28" class="diagram-node ops-fill"></circle>
+                <circle cx="68" cy="130" r="28" class="diagram-node impact-fill"></circle>
+                <text x="160" y="63" text-anchor="middle" class="diagram-label">Connect</text>
+                <text x="252" y="135" text-anchor="middle" class="diagram-label">Score</text>
+                <text x="160" y="207" text-anchor="middle" class="diagram-label">Dispatch</text>
+                <text x="68" y="135" text-anchor="middle" class="diagram-label">Learn</text>
+                <text x="160" y="132" text-anchor="middle" class="diagram-center">Recovery Loop</text>
+              </svg>
+            </div>
           </div>
         </section>
 
         <section class="slide theme-data">
           <div class="eyebrow">Section 3 · System Architecture</div>
           <h2>Four layers make the platform actionable</h2>
-          <div class="layer-stack">
-            <article class="layer-band layer-data">
-              <span class="layer-label">Data</span>
-              <p>Meter, grid, billing, prepaid feeds</p>
-            </article>
-            <article class="layer-band layer-platform">
-              <span class="layer-label">Platform</span>
-              <p>Clean, align, store, prepare</p>
-            </article>
-            <article class="layer-band layer-ai">
-              <span class="layer-label">AI</span>
-              <p>Detect, score, explain</p>
-            </article>
-            <article class="layer-band layer-ops">
-              <span class="layer-label">Action</span>
-              <p>Dispatch, inspect, monitor, learn</p>
-            </article>
+          <div class="content-with-diagram">
+            <div class="layer-stack">
+              <article class="layer-band layer-data">
+                <span class="layer-label">Data</span>
+                <p>Meter, grid, billing, prepaid feeds</p>
+              </article>
+              <article class="layer-band layer-platform">
+                <span class="layer-label">Platform</span>
+                <p>Clean, align, store, prepare</p>
+              </article>
+              <article class="layer-band layer-ai">
+                <span class="layer-label">AI</span>
+                <p>Detect, score, explain</p>
+              </article>
+              <article class="layer-band layer-ops">
+                <span class="layer-label">Action</span>
+                <p>Dispatch, inspect, monitor, learn</p>
+              </article>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 320 260" aria-label="System architecture diagram">
+                <rect x="44" y="32" width="232" height="42" rx="14" class="data-fill diagram-node"></rect>
+                <rect x="44" y="86" width="232" height="42" rx="14" class="impact-fill diagram-node"></rect>
+                <rect x="44" y="140" width="232" height="42" rx="14" class="ai-fill diagram-node"></rect>
+                <rect x="44" y="194" width="232" height="42" rx="14" class="ops-fill diagram-node"></rect>
+                <line x1="160" y1="74" x2="160" y2="86" class="diagram-link"></line>
+                <line x1="160" y1="128" x2="160" y2="140" class="diagram-link"></line>
+                <line x1="160" y1="182" x2="160" y2="194" class="diagram-link"></line>
+                <text x="160" y="58" text-anchor="middle" class="diagram-label">Data Sources</text>
+                <text x="160" y="112" text-anchor="middle" class="diagram-label">Shared Platform</text>
+                <text x="160" y="166" text-anchor="middle" class="diagram-label">AI Models</text>
+                <text x="160" y="220" text-anchor="middle" class="diagram-label">Field &amp; Dashboards</text>
+              </svg>
+            </div>
           </div>
         </section>
 
@@ -208,6 +246,21 @@
           <p class="lead compact">
             Clean once. Reuse everywhere. Training and live scoring pull from the same prepared data.
           </p>
+          <div class="diagram-card diagram-card-wide">
+            <svg viewBox="0 0 620 120" aria-label="Data platform flow diagram">
+              <rect x="24" y="28" width="130" height="54" rx="16" class="data-fill diagram-node"></rect>
+              <rect x="188" y="28" width="130" height="54" rx="16" class="impact-fill diagram-node"></rect>
+              <rect x="352" y="28" width="130" height="54" rx="16" class="ai-fill diagram-node"></rect>
+              <rect x="516" y="28" width="80" height="54" rx="16" class="ops-fill diagram-node"></rect>
+              <line x1="154" y1="55" x2="188" y2="55" class="diagram-link"></line>
+              <line x1="318" y1="55" x2="352" y2="55" class="diagram-link"></line>
+              <line x1="482" y1="55" x2="516" y2="55" class="diagram-link"></line>
+              <text x="89" y="60" text-anchor="middle" class="diagram-label">Streaming ingest</text>
+              <text x="253" y="60" text-anchor="middle" class="diagram-label">Clean &amp; align</text>
+              <text x="417" y="60" text-anchor="middle" class="diagram-label">Reusable features</text>
+              <text x="556" y="60" text-anchor="middle" class="diagram-label">Serve</text>
+            </svg>
+          </div>
         </section>
 
         <section class="slide theme-ai">
@@ -301,6 +354,24 @@
             <article class="strength-card"><h3>A4</h3><p>Tamper correlation</p></article>
             <article class="strength-card strength-card-emphasis"><h3>Composite score</h3><p>Fewer wasted inspections</p></article>
           </div>
+          <div class="diagram-card diagram-card-wide">
+            <svg viewBox="0 0 620 130" aria-label="Model fusion diagram">
+              <circle cx="90" cy="44" r="26" class="diagram-node data-fill"></circle>
+              <circle cx="210" cy="44" r="26" class="diagram-node impact-fill"></circle>
+              <circle cx="330" cy="44" r="26" class="diagram-node ai-fill"></circle>
+              <circle cx="450" cy="44" r="26" class="diagram-node ops-fill"></circle>
+              <rect x="228" y="80" width="164" height="34" rx="14" class="diagram-node strength-fill"></rect>
+              <line x1="90" y1="70" x2="275" y2="96" class="diagram-link"></line>
+              <line x1="210" y1="70" x2="292" y2="96" class="diagram-link"></line>
+              <line x1="330" y1="70" x2="310" y2="96" class="diagram-link"></line>
+              <line x1="450" y1="70" x2="345" y2="96" class="diagram-link"></line>
+              <text x="90" y="49" text-anchor="middle" class="diagram-label">A1</text>
+              <text x="210" y="49" text-anchor="middle" class="diagram-label">A2</text>
+              <text x="330" y="49" text-anchor="middle" class="diagram-label">A3</text>
+              <text x="450" y="49" text-anchor="middle" class="diagram-label">A4</text>
+              <text x="310" y="102" text-anchor="middle" class="diagram-label">Composite case score</text>
+            </svg>
+          </div>
         </section>
 
         <section class="slide theme-ops">
@@ -335,22 +406,43 @@
         <section class="slide theme-ops">
           <div class="eyebrow">Slide 19 · Feedback Loop</div>
           <h2>Every inspection improves the next queue</h2>
-          <div class="process-flow compact-flow">
-            <article class="process-step">
-              <span class="step-number">A</span>
-              <h3>Outcome captured</h3>
-              <p>Theft, fault, false positive</p>
-            </article>
-            <article class="process-step">
-              <span class="step-number">B</span>
-              <h3>Labels updated</h3>
-              <p>Results train the next cycle</p>
-            </article>
-            <article class="process-step">
-              <span class="step-number">C</span>
-              <h3>Models improve</h3>
-              <p>Precision rises over time</p>
-            </article>
+          <div class="content-with-diagram">
+            <div class="process-flow compact-flow">
+              <article class="process-step">
+                <span class="step-number">A</span>
+                <h3>Outcome captured</h3>
+                <p>Theft, fault, false positive</p>
+              </article>
+              <article class="process-step">
+                <span class="step-number">B</span>
+                <h3>Labels updated</h3>
+                <p>Results train the next cycle</p>
+              </article>
+              <article class="process-step">
+                <span class="step-number">C</span>
+                <h3>Models improve</h3>
+                <p>Precision rises over time</p>
+              </article>
+            </div>
+            <div class="diagram-card">
+              <svg viewBox="0 0 320 250" aria-label="Feedback loop diagram">
+                <defs>
+                  <marker id="feedback-arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+                    <path d="M0,0 L8,3 L0,6 Z" class="diagram-arrow"></path>
+                  </marker>
+                </defs>
+                <path d="M90 76 C120 38 200 38 230 76" class="diagram-loop" marker-end="url(#feedback-arrow)"></path>
+                <path d="M230 160 C200 202 120 202 90 160" class="diagram-loop" marker-end="url(#feedback-arrow)"></path>
+                <circle cx="160" cy="54" r="26" class="diagram-node ops-fill"></circle>
+                <circle cx="236" cy="118" r="26" class="diagram-node impact-fill"></circle>
+                <circle cx="160" cy="184" r="26" class="diagram-node ai-fill"></circle>
+                <circle cx="84" cy="118" r="26" class="diagram-node data-fill"></circle>
+                <text x="160" y="59" text-anchor="middle" class="diagram-label">Inspect</text>
+                <text x="236" y="123" text-anchor="middle" class="diagram-label">Label</text>
+                <text x="160" y="189" text-anchor="middle" class="diagram-label">Train</text>
+                <text x="84" y="123" text-anchor="middle" class="diagram-label">Queue</text>
+              </svg>
+            </div>
           </div>
         </section>
 
@@ -389,6 +481,18 @@
               <h3>Controlled rollout</h3>
               <p>Advisory first, automation later.</p>
             </article>
+          </div>
+          <div class="diagram-card diagram-card-wide">
+            <svg viewBox="0 0 620 160" aria-label="Feeder voltage profile diagram">
+              <line x1="54" y1="24" x2="54" y2="134" class="diagram-axis"></line>
+              <line x1="54" y1="134" x2="574" y2="134" class="diagram-axis"></line>
+              <path d="M70 52 C170 58 230 84 320 92 C400 100 480 112 558 126" class="diagram-line-warn"></path>
+              <path d="M70 70 C170 74 250 84 330 88 C420 92 500 98 558 104" class="diagram-line-good"></path>
+              <text x="70" y="20" class="diagram-small">Voltage</text>
+              <text x="500" y="152" class="diagram-small">End of feeder</text>
+              <text x="394" y="66" class="diagram-small warn-text">Before optimization</text>
+              <text x="382" y="112" class="diagram-small good-text">After optimization</text>
+            </svg>
           </div>
         </section>
 
@@ -523,6 +627,18 @@
             <article class="timeline-item"><span class="timeline-phase">Months 1–6</span><p>Governance, hosting, Act 843 controls, pilot</p></article>
             <article class="timeline-item"><span class="timeline-phase">Months 7–18</span><p>Models, mobile workflows, grid intelligence</p></article>
             <article class="timeline-item"><span class="timeline-phase">Months 19–36</span><p>Regional scale-up, careful automation, transfer</p></article>
+          </div>
+          <div class="diagram-card diagram-card-wide">
+            <svg viewBox="0 0 620 120" aria-label="Roadmap progression diagram">
+              <rect x="24" y="36" width="172" height="34" rx="16" class="impact-fill diagram-node"></rect>
+              <rect x="224" y="36" width="172" height="34" rx="16" class="ai-fill diagram-node"></rect>
+              <rect x="424" y="36" width="172" height="34" rx="16" class="ops-fill diagram-node"></rect>
+              <line x1="196" y1="53" x2="224" y2="53" class="diagram-link"></line>
+              <line x1="396" y1="53" x2="424" y2="53" class="diagram-link"></line>
+              <text x="110" y="58" text-anchor="middle" class="diagram-label">Prove value</text>
+              <text x="310" y="58" text-anchor="middle" class="diagram-label">Expand models</text>
+              <text x="510" y="58" text-anchor="middle" class="diagram-label">Scale safely</text>
+            </svg>
           </div>
         </section>
 
